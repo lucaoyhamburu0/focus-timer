@@ -2,6 +2,8 @@
   "name": "focus-timer",
   "version": "1.0.0",
   "description": "Pomodoro timer en la terminal",
+  "author": "lucaoyhamburu0",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "start": "node timer.js"
